@@ -378,10 +378,8 @@ Este proyecto está bajo la Licencia MIT. Ver `LICENSE` para más detalles.
 
 ## 📞 Soporte
 
-- **GitHub Issues**: Para bugs y feature requests
-- **Email**: soporte@tradingbot.com
-- **Discord**: [Servidor de la Comunidad](https://discord.gg/tradingbot)
-- **Documentación**: [docs.tradingbot.com](https://docs.tradingbot.com)
+
+
 
 ## 🙏 Agradecimientos
 
